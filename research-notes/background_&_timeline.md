@@ -14,7 +14,9 @@
 
 **December 2, 2026 | Government Response**  
 The U.S. government publicly referred to the recent cryptographic discoveries and called for a faster transition to post-quantum cryptography. This showed that preparing for future security risks was becoming a more immediate priority.
+
 **December 5, 2026 | Public Disclosure**
 Open AI and Anthropic publicly announced that researchers testing unreleased AI models had independently found weaknesses in some cryptography used to protect the internet. They explained that the weaknesses already existed in the mathematics and were not considered an immediate threat to the public.
+
 **First Half of 2027 | Planned Transition**
 Open AI and Anthropic said they were moving their own systems toward post-quantum cryptography sooner than originally planned, targeting the first half of 2027 , with critical systems expected to transition earlier.
