@@ -21,14 +21,20 @@ These discoveries have raised concerns about internet security, leading organiza
 ## Key Findings 
 
 [] In December 2026, unreleased AI models from OpenAI and Anthropic found weaknesses in some internet encryption. The flaws are in the underlying math, not new bugs. Both companies say there's no immediate threat to the public. Post-quantum encryption isn't affected.
+
 [] OpenAI and Anthropic reported the findings to the US government and are keeping the details private. The NSA ordered national security systems to switch to post-quantum cryptography now, and Cloudflare moved its upgrade deadline from 2029 to the end of 2027.
+
 [] Developers don't need to panic, since nobody has said which systems are affected. They should still list where their software uses cryptography, decide what to fix first, and move to NIST's post-quantum standards without hard-coding algorithms.
+
 [] The ethics fight is over control. The NSA asked AI companies to pause this research and is considering security clearances for researchers. Meanwhile, 200+ security researchers want the companies to loosen their new limits.
+
 [] Going forward, AI will be a major tool for both defenders and attackers, so security has to keep up as AI gets more capable.
 
 ## Video
 
 [YOUTUBE VIDEO LINK](https://www.youtube.com/watch?v=cSCYDeZ6xes)
+
+[Video Assets](presentation-materials/AI%20Is%20Finding%20Weaknesses%20in%20Internet%20Security.pdf)
 
 ## AI Evaluation
 
@@ -38,7 +44,7 @@ These discoveries have raised concerns about internet security, leading organiza
 
 ## Final Discussion Question
 
-Should governments be allowed to restrict or pause AI security research? And does that just give attackers a head start?
+Should AI companies restrict their models from cryptographic research, or would restrictions slow down important cybersecurity work?
 
 ## Sources Used 
 
