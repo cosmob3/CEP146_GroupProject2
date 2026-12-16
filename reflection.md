@@ -61,18 +61,18 @@ D and E: pending
 - What did it say you should improve?
 
 ```text
-- **No discussion question:** the README heading is empty, and I found no question elsewhere in the repo.
-- **Unfinished README:** Key Findings is still placeholder text and the video link is empty.
-- **Reported claim stated as fact:** your notes say the NSA asked companies to pause research. This comes from news reports citing anonymous sources, so write "reportedly".
-- **Misleading sentence:** the developer notes say the announcement is not confirmation of active internet flaws. OpenAI and Anthropic did confirm weaknesses. What they said is that these aren't an immediate threat.
-- **Proofreading:** fix "reamin", "Impostantly" and "Open AI".
+- No discussion question: the README heading is empty, and I found no question elsewhere in the repo.
+- Unfinished README: Key Findings is still placeholder text and the video link is empty.
+- Reported claim stated as fact: your notes say the NSA asked companies to pause research. This comes from news reports citing anonymous sources, so write "reportedly".
+- Misleading sentence: the developer notes say the announcement is not confirmation of active internet flaws. OpenAI and Anthropic did confirm weaknesses. What they said is that these aren't an immediate threat.
+- Proofreading: fix "reamin", "Impostantly" and "Open AI".
 
-- **Missing contributor:** I found no commits from Rei Jashari on any branch.
-- **Unmerged work:** Curtis's two commits are only on `ai-evaluation-curtis`, not on `main`.
-- **Uneven contributions:** most commits are Bryan's, and several went straight to `main`.
-- **Leftover template text:** remove "GitHub habits to follow" from the README.
-- **Broken link:** `ai-mgitodel-1.md` should be `ai-model-1.md`.
-- **Issues:** make sure they are assigned and closed. This score could move once they're checked.
+- Missing contributor: I found no commits from Rei Jashari on any branch.
+- Unmerged work: Curtis's two commits are only on `ai-evaluation-curtis`, not on `main`.
+- Uneven contributions: most commits are Bryan's, and several went straight to `main`.
+- Leftover template text: remove "GitHub habits to follow" from the README.
+- Broken link: `ai-mgitodel-1.md` should be `ai-model-1.md`.
+- Issues: make sure they are assigned and closed. This score could move once they're checked.
 
 - Merge that branch, since both evaluation files are empty on `main`.
 - Save this prompt and my full response in `ai-model-2.md`.
@@ -168,7 +168,6 @@ The only suggestion that is not worth changing is the deletion of the student ID
 *How did AI help you (or not help you) while you were working on this project?*
 
 ---
-## Part B --- AI Research Assistance Reflection
 
 ### B1. How You Used AI During Research
 
