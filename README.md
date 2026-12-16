@@ -6,8 +6,8 @@
 |---|------|---------------|-------------|
 | 1 | Rei Jashari |  Intro | Topic Discussion and combined script |
 | 2 | Mahta Nojavan |  What happened | Issue tracking |
-| 3 | Micaela Ivanova Suarez Vargas (115386260) |  Why it matters | Sources list and citation checks |
-| 4 | Bryan Velasco (118666197) |  What's next | Repo setup and starter Issues |
+| 3 | Micaela Ivanova Suarez Vargas |  Why it matters | Sources list and citation checks |
+| 4 | Bryan Velasco |  What's next | Repo setup and starter Issues |
 | 5 | Curtis Carpio | Conclusion | Video editing and YouTube upload |
 
 ## Summary
@@ -50,12 +50,3 @@ Should AI companies restrict their models from cryptographic research, or would 
 
 [SOURCE.md](SOURCE.md)
 
---- 
-
-## GitHub habits to follow:
-
-- Every team member must commit to the repository — commits are how we see who contributed
-- Use Issues to assign tasks and track what needs to be done
-- Use branches when working on different sections, then merge with a Pull Request
-- Use the Discussion board for team communication and for responding to other groups
-- Write clear commit messages
