@@ -6,7 +6,7 @@
 
 ---
 
-### A1. AI Model 1 — Summary
+### A1. AI Model 1 — Summary (ChatGPT)
 
 - Which AI model did you use? (name and version if known)
 - What score did it suggest for each category?
@@ -15,10 +15,20 @@
 
 ---
 
-### A2. AI Model 2 — Summary
+### A2. AI Model 2 — Summary (Claude)
 
-- Which AI model did you use? (name and version if known)
+- Which AI model did you use? 
+Claude Opus 5.5
+
 - What score did it suggest for each category?
+
+```text
+A. Content & Presentation: 1.2%
+B. GitHub Usage & Collaboration: 1.1%
+C. AI Evaluation Setup: 0.9%
+D and E: pending
+```
+
 - What were its main strengths comments?
 - What did it say you should improve?
 
