@@ -9,10 +9,23 @@
 ### A1. AI Model 1 — Summary
 
 - Which AI model did you use? (name and version if known)
+  ChatGPT
+  
 - What score did it suggest for each category?
+  | Category                        | Score       |
+  | ------------------------------- | ----------- |
+  | A. Content & Presentation       | 1.1 / 2     |
+  | B. GitHub Usage & Collaboration | 1.1 / 2     |
+  | C. AI Evaluation Setup          | 0.5 / 2     |
+  | D. AI Grading Reflection        | Pending     |
+  | E. AI Research Reflection       | Pending     |
+  | **Evaluated subtotal**          | **2.7 / 6** |
+  
 - What were its main strengths comments?
+  It highlights as the project's main strengths: a good topic selection (current and relevant), good team organization (showing GitHub collaboration),       use of relevant research sources and have a good project structure. 
+  
 - What did it say you should improve?
-
+  We needed to complete missing sections, improve our research explanations, show better GitHub collaboration (create and close issues), include the        missing AI evaluation evidence and finish the reflection section.
 ---
 
 ### A2. AI Model 2 — Summary
