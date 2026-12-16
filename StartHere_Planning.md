@@ -12,15 +12,14 @@
 
 Everything must be committed to your group's GitHub repository before the deadline:
 
-- [ ] Research notes and sources (`SOURCES.md`)
-- [ ] Video script or presentation outline (`/presentation-materials`)
-- [ ] Slides, visuals, or demo materials (if used)
-- [ ] Code examples or AI tool demos (if applicable)
-- [ ] YouTube video link in `README.md` — must be **PUBLIC**
-- [ ] Final discussion question — shown in both the video and `README.md`
-- [ ] **AI Evaluation folder** — your written prompts and AI responses from 2 AI models (`/ai-evaluation/`)
-- [ ] **Reflection document** (`reflection.md`) — following the required structure below
-- [ ] GitHub collaboration evidence — Issues, commits from all members, branches, pull requests, Discussion board
+- [X] Research notes and sources (`SOURCES.md`)
+- [X] Video script or presentation outline (`/presentation-materials`)
+- [X] Slides, visuals, or demo materials (if used)
+- [X] YouTube video link in `README.md` — must be **PUBLIC**
+- [X] Final discussion question — shown in both the video and `README.md`
+- [X] **AI Evaluation folder** — your written prompts and AI responses from 2 AI models (`/ai-evaluation/`)
+- [X] **Reflection document** (`reflection.md`) — following the required structure below
+- [X] GitHub collaboration evidence — Issues, commits from all members, branches, pull requests, Discussion board
 
 ---
 
