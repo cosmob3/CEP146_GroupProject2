@@ -38,7 +38,7 @@ These discoveries have raised concerns about internet security, leading organiza
 
 ## AI Evaluation
 
-[AI Model 1 - ChatGPT](ai-evaluation/ai-mgitodel-1.md)
+[AI Model 1 - ChatGPT](ai-evaluation/ai-model-1.md)
 
 [AI Model 2 - Claude](ai-evaluation/ai-model-2.md)
 
