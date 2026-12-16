@@ -56,7 +56,14 @@
 ### A5. What Would You Do Differently?
 
 - Based on what the AI told you, is there anything you would change if you could redo the project?
+
+Yes, based on the AI feedback, we would change some things if we could redo the project. First, we would organize the GitHub tasks better and make sure everyone has clear responsibilities and contributes to the project. We would also complete the README sections earlier instead of leaving some parts until the end. Finally, we would organize the AI evaluation files from the beginning and double-check that all the project requirements are completed before submitting. This would help us avoid missing information and have better evidence of our teamwork.
+
 - Is there anything the AI suggested that you think is NOT worth changing? Explain why.
+
+Most AI suggestions were related to incomplete work. Therefore, instead of considering them not worth changing, they are necessary and serve as a guide to completing the project. Other suggestions were related to fixing typos and improving the distribution of work. In general, they are valid and logical suggestions that need to be addressed.
+
+The only suggestion that is not worth changing is the deletion of the student IDs from the README because including them is a requirement of the project. Therefore, this was an inaccurate Claude suggestion.
 
 ---
 
